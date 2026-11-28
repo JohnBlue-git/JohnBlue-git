@@ -2,7 +2,7 @@
 <h3 align="center">I am a software engineer from Taiwan</h3>
 <h3 align="center">Contact: johnblue.git@gmail.com</h3>
 
-## $\color{#00ADD8}{\text{ eBPF, Virtualization \& Platform Security }}$
+## eBPF, Virtualization &amp; Platform Security
 
 ### [QEMU-eBPF-Sandbox](https://github.com/JohnBlue-git/QEMU-eBPF-Sandbox)
 Build a minimal QEMU image with eBPF.
@@ -19,7 +19,7 @@ Combine eBPF with Redfish EventService for host monitoring and governance.
 
 [![HTTPS-Guard](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HTTPS-Guard)](https://github.com/JohnBlue-git/HTTPS-Guard)
 
-## $\color{#00ADD8}{\text{ Linux, Embedded \& OpenBMC }}$
+## Linux, Embedded &amp; OpenBMC
 
 ### [HowToYocto](https://github.com/JohnBlue-git/HowToYocto)
 Build a minimal Linux image with custom applications using Yocto.
@@ -51,7 +51,7 @@ Monitor remote systemd services and summarize CPU and memory use.
 
 [![RemoteServiceMonitor](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=RemoteServiceMonitor)](https://github.com/JohnBlue-git/RemoteServiceMonitor)
 
-## $\color{#00ADD8}{\text{ Systems Programming \& Concurrency }}$
+## Systems Programming &amp; Concurrency
 
 ### [Process-Thread-Synchronization_Note](https://github.com/JohnBlue-git/Process-Thread-Synchronization_Note)
 Notes about processes, threads, and synchronization.
@@ -83,7 +83,7 @@ Concurrency examples in Go.
 
 [![GolangConcurrencyDemo](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=GolangConcurrencyDemo)](https://github.com/JohnBlue-git/GolangConcurrencyDemo)
 
-## $\color{#00ADD8}{\text{ Build, Testing \& Developer Tools }}$
+## Build, Testing &amp; Developer Tools
 
 ### [C_Compile_BuildSystem](https://github.com/JohnBlue-git/C_Compile_BuildSystem)
 Notes and playgrounds for C/C++, compilation, and build systems.
@@ -105,7 +105,7 @@ Pytest notes and examples.
 
 [![HowToPytest](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToPytest)](https://github.com/JohnBlue-git/HowToPytest)
 
-## $\color{#00ADD8}{\text{ Backend Services \& APIs }}$
+## Backend Services &amp; APIs
 
 ### [MultiFish](https://github.com/JohnBlue-git/MultiFish)
 Go backend for accessing multiple BMCs through Redfish.
@@ -127,7 +127,7 @@ Web API sample using Node.js.
 
 [![NodejsWebApi-VersionOne](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=NodejsWebApi-VersionOne)](https://github.com/JohnBlue-git/NodejsWebApi-VersionOne)
 
-## $\color{#00ADD8}{\text{ Web \& UI }}$
+## Web &amp; UI
 
 ### [ChessBoardGameWeb](https://github.com/JohnBlue-git/ChessBoardGameWeb)
 Angular website with three chess game modes.
@@ -151,7 +151,7 @@ A collection of Claude Code skills managed through symlinks for easy use across 
 
 [![Skill-Repo](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=Skill-Repo)](https://github.com/JohnBlue-git/Skill-Repo)
 
-## $\color{#00ADD8}{\text{ Learning Notes \& Technical References }}$
+## Learning Notes &amp; Technical References
 
 ### [Linux_Note](https://github.com/JohnBlue-git/Linux_Note)
 Common Linux commands, usage, and scripts.
@@ -173,7 +173,7 @@ Notes about HTTP and HTTPS.
 
 [![HTTPS_Notes](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HTTPS_Notes)](https://github.com/JohnBlue-git/HTTPS_Notes)
 
-## $\color{#00ADD8}{\text{ Applied, Data \& Hardware Projects }}$
+## Applied, Data &amp; Hardware Projects
 
 ### [AutomaticCurtain](https://github.com/JohnBlue-git/AutomaticCurtain)
 Arduino automatic-curtain prototype using fuzzy control.
