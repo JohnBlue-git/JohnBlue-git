@@ -173,7 +173,7 @@ Notes about HTTP and HTTPS.
 
 [![HTTPS_Notes](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HTTPS_Notes)](https://github.com/JohnBlue-git/HTTPS_Notes)
 
-## $\color{#00ADD8}{\text{ Applied, Data &amp; Hardware Projects  }}$
+## $\color{#00ADD8}{\text{ Applied, Data / Hardware Projects  }}$
 
 ### [AutomaticCurtain](https://github.com/JohnBlue-git/AutomaticCurtain)
 Arduino automatic-curtain prototype using fuzzy control.
