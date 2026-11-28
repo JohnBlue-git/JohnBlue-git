@@ -1,239 +1,199 @@
-
 <h1 align="center">Hi 👋, I'm John Blue</h1>
 <h3 align="center">I am a software engineer from Taiwan</h3>
 <h3 align="center">Contact: johnblue.git@gmail.com</h3>
 
+## $\color{#00ADD8}{\text{ eBPF, Virtualization \& Platform Security }}$
 
-## $\color{#00ADD8}{\text{ eBPF Projects }}$
+### [QEMU-eBPF-Sandbox](https://github.com/JohnBlue-git/QEMU-eBPF-Sandbox)
+Build a minimal QEMU image with eBPF.
 
-<!-- <a align="center">QEMU-eBPF-Sandbox<a/> -->
-<a align="center">QEMU-eBPF-Sandbox<a/>
-<a href="https://github.com/JohnBlue-git/QEMU-eBPF-Sandbox">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=QEMU-eBPF-Sandbox" />
-</a>
+[![QEMU-eBPF-Sandbox](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=QEMU-eBPF-Sandbox)](https://github.com/JohnBlue-git/QEMU-eBPF-Sandbox)
 
-<!-- <a align="center">HTTPS-Guard<a/> -->
-<a align="center">HTTPS-Guard<a/>
-<a href="https://github.com/JohnBlue-git/HTTPS-Guard">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HTTPS-Guard" />
-</a>
+### [Windows-eBPF-Sandbox](https://github.com/JohnBlue-git/Windows-eBPF-Sandbox)
+Run an eBPF-enabled Windows VM from a Linux host.
 
+[![Windows-eBPF-Sandbox](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=Windows-eBPF-Sandbox)](https://github.com/JohnBlue-git/Windows-eBPF-Sandbox)
 
-## $\color{#00ADD8}{\text{ Yocto / OpenBMC / DBus / ... }}$
+### [HTTPS-Guard](https://github.com/JohnBlue-git/HTTPS-Guard)
+Combine eBPF with Redfish EventService for host monitoring and governance.
 
-<!-- <a align="center">HowToYocto<a/> -->
-<a align="center">HowToYocto<a/>
-<a href="https://github.com/JohnBlue-git/HowToYocto">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToYocto" />
-</a>
+[![HTTPS-Guard](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HTTPS-Guard)](https://github.com/JohnBlue-git/HTTPS-Guard)
 
-<!-- <a align="center">HowToPLDM<a/> -->
-<a align="center">HowToPLDM<a/>
-<a href="https://github.com/JohnBlue-git/HowToPLDM">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToPLDM" />
-</a>
+## $\color{#00ADD8}{\text{ Linux, Embedded \& OpenBMC }}$
 
-<!-- <a align="center">HowToSDBusPlus<a/> -->
-<a align="center">HowToSDBusPlus<a/>
-<a href="https://github.com/JohnBlue-git/HowToSDBusPlus">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToSDBusPlus" />
-</a>
+### [HowToYocto](https://github.com/JohnBlue-git/HowToYocto)
+Build a minimal Linux image with custom applications using Yocto.
 
-<!-- <a align="center">HowToDBus<a/> -->
-<a align="center">HowToDBus<a/>
-<a href="https://github.com/JohnBlue-git/HowToDBus">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToDBus" />
-</a>
+[![HowToYocto](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToYocto)](https://github.com/JohnBlue-git/HowToYocto)
 
-<!-- <a align="center">GoVarlink<a/> -->
-<a align="center">GoVarlink<a/>
-<a href="https://github.com/JohnBlue-git/GoVarlink">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=GoVarlink" />
-</a>
+### [HowToPLDM](https://github.com/JohnBlue-git/HowToPLDM)
+QEMU sample project involving drivers, MCTP, and PLDM.
 
+[![HowToPLDM](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToPLDM)](https://github.com/JohnBlue-git/HowToPLDM)
 
-## $\color{#00ADD8}{\text{ Linux / Systemd / ... }}$
+### [HowToDBus](https://github.com/JohnBlue-git/HowToDBus)
+Notes and examples for using D-Bus.
 
-<!-- <a align="center">HowToLinuxDomainSockets<a/> -->
-<a align="center">HowToLinuxDomainSockets<a/>
-<a href="https://github.com/JohnBlue-git/HowToLinuxDomainSockets">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToLinuxDomainSockets" />
-</a>
+[![HowToDBus](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToDBus)](https://github.com/JohnBlue-git/HowToDBus)
 
-<!-- <a align="center">RemoteServiceMonitor<a/> -->
-<a align="center">RemoteServiceMonitor<a/>
-<a href="https://github.com/JohnBlue-git/RemoteServiceMonitor">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=RemoteServiceMonitor" />
-</a>
+### [HowToSDBusPlus](https://github.com/JohnBlue-git/HowToSDBusPlus)
+Notes about coding with sdbusplus.
 
-<!-- <a align="center">Linux_Note<a/> -->
-<a align="center">Linux_Note<a/>
-<a href="https://github.com/JohnBlue-git/Linux_Note">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=Linux_Note" />
-</a>
+[![HowToSDBusPlus](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToSDBusPlus)](https://github.com/JohnBlue-git/HowToSDBusPlus)
 
-<!-- <a align="center">LinuxKernel_Note<a/> -->
-<a align="center">LinuxKernel_Note<a/>
-<a href="https://github.com/JohnBlue-git/LinuxKernel_Note">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=LinuxKernel_Note" />
-</a>
+### [MyTarScript](https://github.com/JohnBlue-git/MyTarScript)
+Bash examples using `tar`, with C code demonstrating how to work with scripts.
 
-<!-- <a align="center">Linux_Partition_LVM_Note<a/> -->
-<a align="center">Linux_Partition_LVM_Note<a/>
-<a href="https://github.com/JohnBlue-git/Linux_Partition_LVM_Note">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=Linux_Partition_LVM_Note" />
-</a>
+[![MyTarScript](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=MyTarScript)](https://github.com/JohnBlue-git/MyTarScript)
 
-<!-- <a align="center">Systemctl_Note<a/> -->
-<a align="center">Systemctl_Note<a/>
-<a href="https://github.com/JohnBlue-git/Systemctl_Note">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=Systemctl_Note" />
-</a>
+### [RemoteServiceMonitor](https://github.com/JohnBlue-git/RemoteServiceMonitor)
+Monitor remote systemd services and summarize CPU and memory use.
 
-<!-- <a align="center">HowToAptPackage<a/> -->
-<a align="center">HowToAptPackage<a/>
-<a href="https://github.com/JohnBlue-git/HowToAptPackage">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToAptPackage" />
-</a>
+[![RemoteServiceMonitor](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=RemoteServiceMonitor)](https://github.com/JohnBlue-git/RemoteServiceMonitor)
 
+## $\color{#00ADD8}{\text{ Systems Programming \& Concurrency }}$
 
-## $\color{#00ADD8}{\text{ Backend Projects }}$
+### [Process-Thread-Synchronization_Note](https://github.com/JohnBlue-git/Process-Thread-Synchronization_Note)
+Notes about processes, threads, and synchronization.
 
-<!-- <a align="center">MultiFish<a/> -->
-<a align="center">MultiFish<a/>
-<a href="https://github.com/JohnBlue-git/MultiFish">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=MultiFish" />
-</a>
+[![Process-Thread-Synchronization_Note](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=Process-Thread-Synchronization_Note)](https://github.com/JohnBlue-git/Process-Thread-Synchronization_Note)
 
-<!-- <a align="center">K8s-Flask-Postgres<a/> -->
-<a align="center">K8s-Flask-Postgres<a/>
-<a href="https://github.com/JohnBlue-git/K8s-Flask-Postgres">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=K8s-Flask-Postgres" />
-</a>
+### [HowToLinuxDomainSockets](https://github.com/JohnBlue-git/HowToLinuxDomainSockets)
+Explore Linux domain sockets and network sockets.
 
-<!-- <a align="center">HowToBoostAsio<a/> -->
-<a align="center">HowToBoostAsio<a/>
-<a href="https://github.com/JohnBlue-git/HowToBoostAsio">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToBoostAsio" />
-</a>
+[![HowToLinuxDomainSockets](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToLinuxDomainSockets)](https://github.com/JohnBlue-git/HowToLinuxDomainSockets)
 
-<!-- <a align="center">HTTPS_Notes<a/> -->
-<a align="center">HTTPS_Notes<a/>
-<a href="https://github.com/JohnBlue-git/HTTPS_Notes">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HTTPS_Notes" />
-</a>
+### [ProducerConsumerDesign](https://github.com/JohnBlue-git/ProducerConsumerDesign)
+Producer-consumer examples, including ring-buffer designs.
 
-<!-- <a align="center">BoostAsioWebApi-VersionOne<a/> -->
-<a align="center">BoostAsioWebApi-VersionOne<a/>
-<a href="https://github.com/JohnBlue-git/BoostAsioWebApi-VersionOne">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=BoostAsioWebApi-VersionOne" />
-</a>
+[![ProducerConsumerDesign](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=ProducerConsumerDesign)](https://github.com/JohnBlue-git/ProducerConsumerDesign)
 
-<!-- <a align="center">NodejsWebApi-VersionOne<a/> -->
-<a align="center">NodejsWebApi-VersionOne<a/>
-<a href="https://github.com/JohnBlue-git/NodejsWebApi-VersionOne">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=NodejsWebApi-VersionOne" />
-</a>
+### [HowToShareMemory](https://github.com/JohnBlue-git/HowToShareMemory)
+Shared-memory examples in C and C++.
 
+[![HowToShareMemory](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToShareMemory)](https://github.com/JohnBlue-git/HowToShareMemory)
 
-## $\color{#00ADD8}{\text{ C++ }}$
+### [HowToCoroutine](https://github.com/JohnBlue-git/HowToCoroutine)
+C++ coroutine practice.
 
-<!-- <a align="center">HowToCoroutine<a/> -->
-<a align="center">HowToCoroutine<a/>
-<a href="https://github.com/JohnBlue-git/HowToCoroutine">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToCoroutine" />
-</a>
+[![HowToCoroutine](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToCoroutine)](https://github.com/JohnBlue-git/HowToCoroutine)
 
-<!-- <a align="center">CXX_Note<a/> -->
-<a align="center">CXX_Note<a/>
-<a href="https://github.com/JohnBlue-git/CXX_Note">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=CXX_Note" />
-</a>
+### [GolangConcurrencyDemo](https://github.com/JohnBlue-git/GolangConcurrencyDemo)
+Concurrency examples in Go.
 
-<!-- <a align="center">ProducerConsumerDesign<a/> -->
-<a align="center">ProducerConsumerDesign<a/>
-<a href="https://github.com/JohnBlue-git/ProducerConsumerDesign">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=ProducerConsumerDesign" />
-</a>
+[![GolangConcurrencyDemo](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=GolangConcurrencyDemo)](https://github.com/JohnBlue-git/GolangConcurrencyDemo)
 
-<!-- <a align="center">BasicThreadLock<a/> -->
-<a align="center">BasicThreadLock<a/>
-<a href="https://github.com/JohnBlue-git/BasicThreadLock">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=BasicThreadLock" />
-</a>
+## $\color{#00ADD8}{\text{ Build, Testing \& Developer Tools }}$
 
-<!-- <a align="center"><a/> -->
-<a align="center">HowToShareMemory<a/>
-<a href="https://github.com/JohnBlue-git/HowToShareMemory">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToShareMemory" />
-</a>
+### [C_Compile_BuildSystem](https://github.com/JohnBlue-git/C_Compile_BuildSystem)
+Notes and playgrounds for C/C++, compilation, and build systems.
 
-<!-- <a align="center">LoadBalanceProcessing<a/> -->
-<a align="center">LoadBalanceProcessing<a/>
-<a href="https://github.com/JohnBlue-git/">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=LoadBalanceProcessing" />
-</a>
+[![C_Compile_BuildSystem](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=C_Compile_BuildSystem)](https://github.com/JohnBlue-git/C_Compile_BuildSystem)
 
+### [Windows_CMake_Build](https://github.com/JohnBlue-git/Windows_CMake_Build)
+Build an executable and shared library with CMake on Windows.
 
-## $\color{#00ADD8}{\text{ Golang }}$
+[![Windows_CMake_Build](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=Windows_CMake_Build)](https://github.com/JohnBlue-git/Windows_CMake_Build)
 
-<!-- <a align="center">GolangConcurrencyDemo<a/> -->
-<a align="center">GolangConcurrencyDemo<a/>
-<a href="https://github.com/JohnBlue-git/GolangConcurrencyDemo">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=GolangConcurrencyDemo" />
-</a>
+### [HowToGoogleTest](https://github.com/JohnBlue-git/HowToGoogleTest)
+GoogleTest notes and examples.
 
-<!-- <a align="center">GolangOOP<a/> -->
-<a align="center">GolangOOP<a/>
-<a href="https://github.com/JohnBlue-git/GolangOOP">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=GolangOOP" />
-</a>
+[![HowToGoogleTest](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToGoogleTest)](https://github.com/JohnBlue-git/HowToGoogleTest)
 
+### [HowToPytest](https://github.com/JohnBlue-git/HowToPytest)
+Pytest notes and examples.
 
-## $\color{#00ADD8}{\text{ Shell Script }}$
+[![HowToPytest](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToPytest)](https://github.com/JohnBlue-git/HowToPytest)
 
-<!-- <a align="center">MyTarScript<a/> -->
-<a align="center">MyTarScript<a/>
-<a href="https://github.com/JohnBlue-git/MyTarScript">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=MyTarScript" />
-</a>
+## $\color{#00ADD8}{\text{ Backend Services \& APIs }}$
 
+### [MultiFish](https://github.com/JohnBlue-git/MultiFish)
+Go backend for accessing multiple BMCs through Redfish.
 
-## $\color{#00ADD8}{\text{ Build System / CMake / Meson }}$
+[![MultiFish](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=MultiFish)](https://github.com/JohnBlue-git/MultiFish)
 
-<!-- <a align="center">BuildSystem_Note<a/> -->
-<a align="center">BuildSystem_Note<a/>
-<a href="https://github.com/JohnBlue-git/BuildSystem_Note">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=BuildSystem_Note" />
-</a>
+### [K8s-Flask-Postgres](https://github.com/JohnBlue-git/K8s-Flask-Postgres)
+Flask and PostgreSQL application running on Kubernetes.
 
-<!-- <a align="center">CMakeGoogleTest<a/> -->
-<a align="center">CMakeGoogleTest<a/>
-<a href="https://github.com/JohnBlue-git/CMakeGoogleTest">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=CMakeGoogleTest" />
-</a>
+[![K8s-Flask-Postgres](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=K8s-Flask-Postgres)](https://github.com/JohnBlue-git/K8s-Flask-Postgres)
 
-<!-- <a align="center">MesonGoogleTest<a/> -->
-<a align="center">MesonGoogleTest<a/>
-<a href="https://github.com/JohnBlue-git/MesonGoogleTest">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=MesonGoogleTest" />
-</a>
+### [BoostAsioWebApi-VersionOne](https://github.com/JohnBlue-git/BoostAsioWebApi-VersionOne)
+Web API sample using Boost.Asio.
 
+[![BoostAsioWebApi-VersionOne](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=BoostAsioWebApi-VersionOne)](https://github.com/JohnBlue-git/BoostAsioWebApi-VersionOne)
 
-## $\color{#00ADD8}{\text{ Git / Repo Manifest }}$
+### [NodejsWebApi-VersionOne](https://github.com/JohnBlue-git/NodejsWebApi-VersionOne)
+Web API sample using Node.js.
 
-<!-- <a align="center">Git_Note<a/> -->
-<a align="center">Git_Note<a/>
-<a href="https://github.com/JohnBlue-git/Git_Note">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=Git_Note" />
-</a>
+[![NodejsWebApi-VersionOne](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=NodejsWebApi-VersionOne)](https://github.com/JohnBlue-git/NodejsWebApi-VersionOne)
 
-<!-- <a align="center">HowToRepoManifest<a/> -->
-<a align="center">HowToRepoManifest<a/>
-<a href="https://github.com/JohnBlue-git/HowToRepoManifest">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToRepoManifest" />
-</a>
+## $\color{#00ADD8}{\text{ Web \& UI }}$
 
+### [ChessBoardGameWeb](https://github.com/JohnBlue-git/ChessBoardGameWeb)
+Angular website with three chess game modes.
+
+[![ChessBoardGameWeb](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=ChessBoardGameWeb)](https://github.com/JohnBlue-git/ChessBoardGameWeb)
+
+### [HTML-CSS-Javascript_Demonstration](https://github.com/JohnBlue-git/HTML-CSS-Javascript_Demonstration)
+Web programming examples using HTML, CSS, and JavaScript.
+
+[![HTML-CSS-Javascript_Demonstration](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HTML-CSS-Javascript_Demonstration)](https://github.com/JohnBlue-git/HTML-CSS-Javascript_Demonstration)
+
+## $\color{#00ADD8}{\text{ AI Skills }}$
+
+### [Resume_Kit](https://github.com/JohnBlue-git/Resume_Kit)
+Use AI and skills to generate HTML presentations, including resumes.
+
+[![Resume_Kit](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=Resume_Kit)](https://github.com/JohnBlue-git/Resume_Kit)
+
+### [Skill-Repo](https://github.com/JohnBlue-git/Skill-Repo)
+A collection of Claude Code skills managed through symlinks for easy use across machines.
+
+[![Skill-Repo](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=Skill-Repo)](https://github.com/JohnBlue-git/Skill-Repo)
+
+## $\color{#00ADD8}{\text{ Learning Notes \& Technical References }}$
+
+### [Linux_Note](https://github.com/JohnBlue-git/Linux_Note)
+Common Linux commands, usage, and scripts.
+
+[![Linux_Note](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=Linux_Note)](https://github.com/JohnBlue-git/Linux_Note)
+
+### [LinuxKernel_Note](https://github.com/JohnBlue-git/LinuxKernel_Note)
+Notes about the Linux kernel.
+
+[![LinuxKernel_Note](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=LinuxKernel_Note)](https://github.com/JohnBlue-git/LinuxKernel_Note)
+
+### [Git_Note](https://github.com/JohnBlue-git/Git_Note)
+Git notes and commands.
+
+[![Git_Note](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=Git_Note)](https://github.com/JohnBlue-git/Git_Note)
+
+### [HTTPS_Notes](https://github.com/JohnBlue-git/HTTPS_Notes)
+Notes about HTTP and HTTPS.
+
+[![HTTPS_Notes](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HTTPS_Notes)](https://github.com/JohnBlue-git/HTTPS_Notes)
+
+## $\color{#00ADD8}{\text{ Applied, Data \& Hardware Projects }}$
+
+### [AutomaticCurtain](https://github.com/JohnBlue-git/AutomaticCurtain)
+Arduino automatic-curtain prototype using fuzzy control.
+
+[![AutomaticCurtain](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=AutomaticCurtain)](https://github.com/JohnBlue-git/AutomaticCurtain)
+
+### [FintechQRcodeTransfer](https://github.com/JohnBlue-git/FintechQRcodeTransfer)
+Fintech prototype for sharing information and transferring via QR code.
+
+[![FintechQRcodeTransfer](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=FintechQRcodeTransfer)](https://github.com/JohnBlue-git/FintechQRcodeTransfer)
+
+### [StockTrendReggression](https://github.com/JohnBlue-git/StockTrendReggression)
+Regression exploration using import/export data and stock-market data.
+
+[![StockTrendReggression](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=StockTrendReggression)](https://github.com/JohnBlue-git/StockTrendReggression)
+
+### [Camera3A_Note](https://github.com/JohnBlue-git/Camera3A_Note)
+Notes about auto exposure, autofocus, and auto white balance.
+
+[![Camera3A_Note](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=Camera3A_Note)](https://github.com/JohnBlue-git/Camera3A_Note)
 
 ## $\color{#00ADD8}{\text{ Tools and Framework }}$
 
@@ -335,14 +295,13 @@
   </tr>
 </table>
 
-
 ## $\color{#00ADD8}{\text{ Languages }}$
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JohnBlue-git\&layout=compact)
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JohnBlue-git&amp;layout=compact)
 
 <h3 align="left">
     This README.md is generated via
     <a href="https://github.com/anuraghazra/github-readme-stats" target="_blank" rel="noreferrer">Anuraghazra's Github-Readme-Stats</a>
-     & 
+     &amp;
     <a href="https://rahuldkjain.github.io/gh-profile-readme-generator" target="_blank" rel="noreferrer">Rahuldkjain's GH-Profile-Readme-Generator</a>
 </h3>
