@@ -51,6 +51,13 @@ Monitor remote systemd services and summarize CPU and memory use.
 
 [![RemoteServiceMonitor](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=RemoteServiceMonitor)](https://github.com/JohnBlue-git/RemoteServiceMonitor)
 
+## $\color{#00ADD8}{\text{ Redfish / BMC Testing \& Automation }}$
+
+### [RedfishAutoYamlTestInterview](https://github.com/JohnBlue-git/RedfishAutoYamlTestInterview)
+A case study of a YAML-driven Redfish conformance-testing framework and its AI-assisted development workflow.
+
+[![RedfishAutoYamlTestInterview](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=RedfishAutoYamlTestInterview)](https://github.com/JohnBlue-git/RedfishAutoYamlTestInterview)
+
 ## $\color{#00ADD8}{\text{ Systems Programming / Concurrency }}$
 
 ### [Process-Thread-Synchronization_Note](https://github.com/JohnBlue-git/Process-Thread-Synchronization_Note)
