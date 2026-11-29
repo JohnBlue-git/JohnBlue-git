@@ -51,56 +51,12 @@ Monitor remote systemd services and summarize CPU and memory use.
 
 [![RemoteServiceMonitor](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=RemoteServiceMonitor)](https://github.com/JohnBlue-git/RemoteServiceMonitor)
 
-## $\color{#00ADD8}{\text{ Redfish / BMC Testing \& Automation }}$
+## $\color{#00ADD8}{\text{ Automation / Testing Tools }}$
 
 ### [RedfishAutoYamlTestInterview](https://github.com/JohnBlue-git/RedfishAutoYamlTestInterview)
 A case study of a YAML-driven Redfish conformance-testing framework and its AI-assisted development workflow.
 
 [![RedfishAutoYamlTestInterview](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=RedfishAutoYamlTestInterview)](https://github.com/JohnBlue-git/RedfishAutoYamlTestInterview)
-
-## $\color{#00ADD8}{\text{ Systems Programming / Concurrency }}$
-
-### [Process-Thread-Synchronization_Note](https://github.com/JohnBlue-git/Process-Thread-Synchronization_Note)
-Notes about processes, threads, and synchronization.
-
-[![Process-Thread-Synchronization_Note](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=Process-Thread-Synchronization_Note)](https://github.com/JohnBlue-git/Process-Thread-Synchronization_Note)
-
-### [HowToLinuxDomainSockets](https://github.com/JohnBlue-git/HowToLinuxDomainSockets)
-Explore Linux domain sockets and network sockets.
-
-[![HowToLinuxDomainSockets](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToLinuxDomainSockets)](https://github.com/JohnBlue-git/HowToLinuxDomainSockets)
-
-### [ProducerConsumerDesign](https://github.com/JohnBlue-git/ProducerConsumerDesign)
-Producer-consumer examples, including ring-buffer designs.
-
-[![ProducerConsumerDesign](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=ProducerConsumerDesign)](https://github.com/JohnBlue-git/ProducerConsumerDesign)
-
-### [HowToShareMemory](https://github.com/JohnBlue-git/HowToShareMemory)
-Shared-memory examples in C and C++.
-
-[![HowToShareMemory](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToShareMemory)](https://github.com/JohnBlue-git/HowToShareMemory)
-
-### [HowToCoroutine](https://github.com/JohnBlue-git/HowToCoroutine)
-C++ coroutine practice.
-
-[![HowToCoroutine](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToCoroutine)](https://github.com/JohnBlue-git/HowToCoroutine)
-
-### [GolangConcurrencyDemo](https://github.com/JohnBlue-git/GolangConcurrencyDemo)
-Concurrency examples in Go.
-
-[![GolangConcurrencyDemo](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=GolangConcurrencyDemo)](https://github.com/JohnBlue-git/GolangConcurrencyDemo)
-
-## $\color{#00ADD8}{\text{ Build, Testing / Developer Tools }}$
-
-### [C_Compile_BuildSystem](https://github.com/JohnBlue-git/C_Compile_BuildSystem)
-Notes and playgrounds for C/C++, compilation, and build systems.
-
-[![C_Compile_BuildSystem](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=C_Compile_BuildSystem)](https://github.com/JohnBlue-git/C_Compile_BuildSystem)
-
-### [Windows_CMake_Build](https://github.com/JohnBlue-git/Windows_CMake_Build)
-Build an executable and shared library with CMake on Windows.
-
-[![Windows_CMake_Build](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=Windows_CMake_Build)](https://github.com/JohnBlue-git/Windows_CMake_Build)
 
 ### [HowToGoogleTest](https://github.com/JohnBlue-git/HowToGoogleTest)
 GoogleTest notes and examples.
@@ -112,39 +68,17 @@ Pytest notes and examples.
 
 [![HowToPytest](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToPytest)](https://github.com/JohnBlue-git/HowToPytest)
 
-## $\color{#00ADD8}{\text{ Backend Services / APIs }}$
+## $\color{#00ADD8}{\text{ Build Systems and Tools }}$
 
-### [MultiFish](https://github.com/JohnBlue-git/MultiFish)
-Go backend for accessing multiple BMCs through Redfish.
+### [C_Compile_BuildSystem](https://github.com/JohnBlue-git/C_Compile_BuildSystem)
+Notes and playgrounds for C/C++, compilation, and build systems.
 
-[![MultiFish](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=MultiFish)](https://github.com/JohnBlue-git/MultiFish)
+[![C_Compile_BuildSystem](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=C_Compile_BuildSystem)](https://github.com/JohnBlue-git/C_Compile_BuildSystem)
 
-### [K8s-Flask-Postgres](https://github.com/JohnBlue-git/K8s-Flask-Postgres)
-Flask and PostgreSQL application running on Kubernetes.
+### [Windows_CMake_Build](https://github.com/JohnBlue-git/Windows_CMake_Build)
+Build an executable and shared library with CMake on Windows.
 
-[![K8s-Flask-Postgres](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=K8s-Flask-Postgres)](https://github.com/JohnBlue-git/K8s-Flask-Postgres)
-
-### [BoostAsioWebApi-VersionOne](https://github.com/JohnBlue-git/BoostAsioWebApi-VersionOne)
-Web API sample using Boost.Asio.
-
-[![BoostAsioWebApi-VersionOne](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=BoostAsioWebApi-VersionOne)](https://github.com/JohnBlue-git/BoostAsioWebApi-VersionOne)
-
-### [NodejsWebApi-VersionOne](https://github.com/JohnBlue-git/NodejsWebApi-VersionOne)
-Web API sample using Node.js.
-
-[![NodejsWebApi-VersionOne](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=NodejsWebApi-VersionOne)](https://github.com/JohnBlue-git/NodejsWebApi-VersionOne)
-
-## $\color{#00ADD8}{\text{ Web / UI }}$
-
-### [ChessBoardGameWeb](https://github.com/JohnBlue-git/ChessBoardGameWeb)
-Angular website with three chess game modes.
-
-[![ChessBoardGameWeb](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=ChessBoardGameWeb)](https://github.com/JohnBlue-git/ChessBoardGameWeb)
-
-### [HTML-CSS-Javascript_Demonstration](https://github.com/JohnBlue-git/HTML-CSS-Javascript_Demonstration)
-Web programming examples using HTML, CSS, and JavaScript.
-
-[![HTML-CSS-Javascript_Demonstration](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HTML-CSS-Javascript_Demonstration)](https://github.com/JohnBlue-git/HTML-CSS-Javascript_Demonstration)
+[![Windows_CMake_Build](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=Windows_CMake_Build)](https://github.com/JohnBlue-git/Windows_CMake_Build)
 
 ## $\color{#00ADD8}{\text{ AI Skills }}$
 
@@ -179,6 +113,72 @@ Git notes and commands.
 Notes about HTTP and HTTPS.
 
 [![HTTPS_Notes](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HTTPS_Notes)](https://github.com/JohnBlue-git/HTTPS_Notes)
+
+## $\color{#00ADD8}{\text{ Systems Programming / Concurrency }}$
+
+### [Process-Thread-Synchronization_Note](https://github.com/JohnBlue-git/Process-Thread-Synchronization_Note)
+Notes about processes, threads, and synchronization.
+
+[![Process-Thread-Synchronization_Note](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=Process-Thread-Synchronization_Note)](https://github.com/JohnBlue-git/Process-Thread-Synchronization_Note)
+
+### [HowToLinuxDomainSockets](https://github.com/JohnBlue-git/HowToLinuxDomainSockets)
+Explore Linux domain sockets and network sockets.
+
+[![HowToLinuxDomainSockets](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToLinuxDomainSockets)](https://github.com/JohnBlue-git/HowToLinuxDomainSockets)
+
+### [ProducerConsumerDesign](https://github.com/JohnBlue-git/ProducerConsumerDesign)
+Producer-consumer examples, including ring-buffer designs.
+
+[![ProducerConsumerDesign](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=ProducerConsumerDesign)](https://github.com/JohnBlue-git/ProducerConsumerDesign)
+
+### [HowToShareMemory](https://github.com/JohnBlue-git/HowToShareMemory)
+Shared-memory examples in C and C++.
+
+[![HowToShareMemory](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToShareMemory)](https://github.com/JohnBlue-git/HowToShareMemory)
+
+### [HowToCoroutine](https://github.com/JohnBlue-git/HowToCoroutine)
+C++ coroutine practice.
+
+[![HowToCoroutine](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HowToCoroutine)](https://github.com/JohnBlue-git/HowToCoroutine)
+
+### [GolangConcurrencyDemo](https://github.com/JohnBlue-git/GolangConcurrencyDemo)
+Concurrency examples in Go.
+
+[![GolangConcurrencyDemo](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=GolangConcurrencyDemo)](https://github.com/JohnBlue-git/GolangConcurrencyDemo)
+
+## $\color{#00ADD8}{\text{ Backend Services / APIs }}$
+
+### [MultiFish](https://github.com/JohnBlue-git/MultiFish)
+Go backend for accessing multiple BMCs through Redfish.
+
+[![MultiFish](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=MultiFish)](https://github.com/JohnBlue-git/MultiFish)
+
+### [K8s-Flask-Postgres](https://github.com/JohnBlue-git/K8s-Flask-Postgres)
+Flask and PostgreSQL application running on Kubernetes.
+
+[![K8s-Flask-Postgres](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=K8s-Flask-Postgres)](https://github.com/JohnBlue-git/K8s-Flask-Postgres)
+
+### [BoostAsioWebApi-VersionOne](https://github.com/JohnBlue-git/BoostAsioWebApi-VersionOne)
+Web API sample using Boost.Asio.
+
+[![BoostAsioWebApi-VersionOne](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=BoostAsioWebApi-VersionOne)](https://github.com/JohnBlue-git/BoostAsioWebApi-VersionOne)
+
+### [NodejsWebApi-VersionOne](https://github.com/JohnBlue-git/NodejsWebApi-VersionOne)
+Web API sample using Node.js.
+
+[![NodejsWebApi-VersionOne](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=NodejsWebApi-VersionOne)](https://github.com/JohnBlue-git/NodejsWebApi-VersionOne)
+
+## $\color{#00ADD8}{\text{ Web / UI }}$
+
+### [ChessBoardGameWeb](https://github.com/JohnBlue-git/ChessBoardGameWeb)
+Angular website with three chess game modes.
+
+[![ChessBoardGameWeb](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=ChessBoardGameWeb)](https://github.com/JohnBlue-git/ChessBoardGameWeb)
+
+### [HTML-CSS-Javascript_Demonstration](https://github.com/JohnBlue-git/HTML-CSS-Javascript_Demonstration)
+Web programming examples using HTML, CSS, and JavaScript.
+
+[![HTML-CSS-Javascript_Demonstration](https://github-readme-stats.vercel.app/api/pin/?username=JohnBlue-git&repo=HTML-CSS-Javascript_Demonstration)](https://github.com/JohnBlue-git/HTML-CSS-Javascript_Demonstration)
 
 ## $\color{#00ADD8}{\text{ Applied, Data / Hardware Projects  }}$
 
